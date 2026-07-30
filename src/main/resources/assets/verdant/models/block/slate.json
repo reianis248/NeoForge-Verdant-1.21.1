@@ -1,0 +1,11 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "north": "verdant:block/slate_sides",
+    "south": "verdant:block/slate_sides",
+    "east": "verdant:block/slate_sides",
+    "west": "verdant:block/slate_sides",
+    "up": "verdant:block/slate_top",
+    "down": "verdant:block/slate_top"
+  }
+}

@@ -4,5 +4,8 @@
   "item.verdant.beanstalk": "Beanstalk",
 
   "block.verdant.chalk": "Chalk",
-  "block.verdant.slate": "Slate"
+  "block.verdant.slate": "Slate",
+  "block.verdant.beanlumber": "Beanlumber",
+  "block.verdant.stripped_beanlumber": "Stripped Beanlumber",
+  "block.verdant.beanplanks": "Beanplanks"
 }

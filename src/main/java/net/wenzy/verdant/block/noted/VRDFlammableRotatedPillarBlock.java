@@ -8,6 +8,7 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.common.ItemAbility;
+import net.wenzy.verdant.block.VRDNaturalBlocks;
 import org.jetbrains.annotations.Nullable;
 
 public class VRDFlammableRotatedPillarBlock extends RotatedPillarBlock {
@@ -16,7 +17,7 @@ public class VRDFlammableRotatedPillarBlock extends RotatedPillarBlock {
     }
 
     @Override
-    public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+    public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos,  Direction direction) {
         return true;
     }
 
@@ -34,7 +35,9 @@ public class VRDFlammableRotatedPillarBlock extends RotatedPillarBlock {
     public @Nullable BlockState getToolModifiedState(BlockState state, UseOnContext context,
                                                      ItemAbility itemAbility, boolean simulate) {
         if(context.getItemInHand().getItem() instanceof AxeItem) {
-            
+            if(state.is(VRDNaturalBlocks.BEANLUMBER)){
+                return VRDNaturalBlocks.STRIPPED_BEANLUMBER.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            }
         }
 
         return super.getToolModifiedState(state, context, itemAbility, simulate);

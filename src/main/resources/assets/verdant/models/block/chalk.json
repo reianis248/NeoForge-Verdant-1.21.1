@@ -1,10 +1,10 @@
 {
   "parent": "block/cube",
   "textures": {
-    "north": "verdant:block/chalk_sides",
-    "south": "verdant:block/chalk_sides",
-    "east": "verdant:block/chalk_sides",
-    "west": "verdant:block/chalk_sides",
+    "north": "verdant:block/chalk_side",
+    "south": "verdant:block/chalk_side",
+    "east": "verdant:block/chalk_side",
+    "west": "verdant:block/chalk_side",
     "up": "verdant:block/chalk_top",
     "down": "verdant:block/chalk_top"
   }

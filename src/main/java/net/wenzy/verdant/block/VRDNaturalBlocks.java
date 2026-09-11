@@ -28,10 +28,10 @@ public class VRDNaturalBlocks {
     public static final DeferredBlock<Block> STRIPPED_BEANLUMBER = registerNaturalBlock("stripped_beanlumber",
             () -> new VRDFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_LOG)));
 
-    public static final DeferredBlock<Block> BEANPLANKS = registerNaturalBlock("beanlumber",
+    public static final DeferredBlock<Block> BEANPLANKS = registerNaturalBlock("beanplanks",
             () -> new VRDFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)));
-    public static final DeferredBlock<Block> BEANLUMBER = registerNaturalBlock("beanlumber",
-            () -> new VRDFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+    public static final DeferredBlock<Block> BEAN_TRAPDOOR = registerNaturalBlock("bean_trapdoor",
+            () -> new VRDFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_TRAPDOOR)));
 
 
 

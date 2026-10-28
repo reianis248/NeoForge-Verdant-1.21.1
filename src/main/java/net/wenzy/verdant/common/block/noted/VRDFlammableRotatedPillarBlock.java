@@ -1,4 +1,4 @@
-package net.wenzy.verdant.block.noted;
+package net.wenzy.verdant.common.block.noted;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -8,7 +8,7 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.common.ItemAbility;
-import net.wenzy.verdant.block.VRDNaturalBlocks;
+import net.wenzy.verdant.common.block.VRDNaturalBlocks;
 import org.jetbrains.annotations.Nullable;
 
 public class VRDFlammableRotatedPillarBlock extends RotatedPillarBlock {

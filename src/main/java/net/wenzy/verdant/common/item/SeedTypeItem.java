@@ -1,4 +1,4 @@
-package net.wenzy.verdant.item;
+package net.wenzy.verdant.common.item;
 
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
